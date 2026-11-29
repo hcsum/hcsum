@@ -45,10 +45,10 @@ Say hi: hi@hcxu.cc
 - [`vendurehq/vendure`](https://github.com/vendurehq/vendure)<br>
   commerce admin UX and framework edge cases<br>
   Interactions: [2 issues](https://github.com/search?q=repo%3Avendurehq%2Fvendure%20is%3Aissue%20author%3Ahcsum%20archived%3Afalse&type=issues), [1 comment](https://github.com/search?q=repo%3Avendurehq%2Fvendure%20commenter%3Ahcsum%20archived%3Afalse&type=issues)
+- [`CaffeineOddity/MarkdownPreviewEnhanced`](https://github.com/CaffeineOddity/MarkdownPreviewEnhanced)<br>
+  Live Markdown preview in the browser for Sublime Text 4 — SSE updates, KaTeX, Mermaid, ECharts, and presentation mode<br>
+  Interactions: [1 PR](https://github.com/search?q=repo%3ACaffeineOddity%2FMarkdownPreviewEnhanced%20is%3Apr%20author%3Ahcsum%20archived%3Afalse&type=issues), [1 comment](https://github.com/search?q=repo%3ACaffeineOddity%2FMarkdownPreviewEnhanced%20commenter%3Ahcsum%20archived%3Afalse&type=issues)
 - [`nanocoai/nanoclaw`](https://github.com/nanocoai/nanoclaw)<br>
   Your own always-on AI assistant: self-hosted, open source, lightweight. Each agent runs in its own container on your machine, on the harness you choose (Claude Code, Codex, Cursor, OpenCode). Talk to it from Slack, WhatsApp, Telegram, Discord and more<br>
   Interactions: [1 issue](https://github.com/search?q=repo%3Ananocoai%2Fnanoclaw%20is%3Aissue%20author%3Ahcsum%20archived%3Afalse&type=issues)
-- [`CaffeineOddity/MarkdownPreviewEnhanced`](https://github.com/CaffeineOddity/MarkdownPreviewEnhanced)<br>
-  Live Markdown preview in the browser for Sublime Text 4 — SSE updates, KaTeX, Mermaid, ECharts, and presentation mode<br>
-  Interactions: [1 PR](https://github.com/search?q=repo%3ACaffeineOddity%2FMarkdownPreviewEnhanced%20is%3Apr%20author%3Ahcsum%20archived%3Afalse&type=issues)
 <!-- OSS_FOOTPRINTS_END -->
