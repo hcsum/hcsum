@@ -35,7 +35,7 @@ Say hi: hi@hcxu.cc
   Interactions: [5 PRs](https://github.com/search?q=repo%3Agrinev%2Fopencode-telegram-bot%20is%3Apr%20author%3Ahcsum%20archived%3Afalse&type=issues), [1 issue](https://github.com/search?q=repo%3Agrinev%2Fopencode-telegram-bot%20is%3Aissue%20author%3Ahcsum%20archived%3Afalse&type=issues), [3 comments](https://github.com/search?q=repo%3Agrinev%2Fopencode-telegram-bot%20commenter%3Ahcsum%20archived%3Afalse&type=issues)
 - [`anomalyco/opencode`](https://github.com/anomalyco/opencode)<br>
   AI coding agents, terminal UX, plugin/runtime behavior<br>
-  Interactions: [1 PR](https://github.com/search?q=repo%3Aanomalyco%2Fopencode%20is%3Apr%20author%3Ahcsum%20archived%3Afalse&type=issues), [4 issues](https://github.com/search?q=repo%3Aanomalyco%2Fopencode%20is%3Aissue%20author%3Ahcsum%20archived%3Afalse&type=issues), [4 comments](https://github.com/search?q=repo%3Aanomalyco%2Fopencode%20commenter%3Ahcsum%20archived%3Afalse&type=issues)
+  Interactions: [1 PR](https://github.com/search?q=repo%3Aanomalyco%2Fopencode%20is%3Apr%20author%3Ahcsum%20archived%3Afalse&type=issues), [3 issues](https://github.com/search?q=repo%3Aanomalyco%2Fopencode%20is%3Aissue%20author%3Ahcsum%20archived%3Afalse&type=issues), [4 comments](https://github.com/search?q=repo%3Aanomalyco%2Fopencode%20commenter%3Ahcsum%20archived%3Afalse&type=issues)
 - [`hcsum/ai-sdk-computer-use`](https://github.com/hcsum/ai-sdk-computer-use)<br>
   Computer-use AI agent dashboard — CambioML frontend coding challenge<br>
   Interactions: [7 PRs](https://github.com/search?q=repo%3Ahcsum%2Fai-sdk-computer-use%20is%3Apr%20author%3Ahcsum%20archived%3Afalse&type=issues)
